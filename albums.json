@@ -1,380 +1,487 @@
-[
-  {
-    "title": "HIPHOP X",
-    "slug": "Hiphop-x",
-    "year": "2026",
-    "cover": "HIPHOPX.png",
-    "tracks": [
-      {
-        "title": "Modlitwa Polaka",
-        "src": "Muzyka/MODLITWA.mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "Rynsztok",
-        "src": "Muzyka/Rynsztok.mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "Cały w dżinie",
-        "src": "Muzyka/cau_w_dzinie.mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "Akapela Makrela",
-        "src": "Muzyka/AKAPELA_MAKRELA(7).mp3",
-        "author": "CichyZabójcaMURDERER, JanuszWick"
-      },
-      {
-        "title": "Freeway Cola",
-        "src": "Muzyka/FREEWAY_COLA_BEZ_DODATKOW(1).mp3",
-        "author": "CichyZabójcaMURDERER, JanuszWick"
-      },
-      {
-        "title": "Maria Konopnicka",
-        "src": "Muzyka/Maria_Konopnicka(5).mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "The price is wrong",
-        "src": "Muzyka/The_Price_is_Wrong (1).mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "ILUMINACJE",
-        "src": "Muzyka/ILUMINACJE(2) (1).mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "Gerbert",
-        "src": "Muzyka/Gerbert.mp3",
-        "author": "CichyZabójcaMURDERER, JanuszWick"
-      },
-      {
-        "title": "Moje gbokie wyznanie",
-        "src": "Muzyka/Moje_gbokie_wyznanie(1).mp3",
-        "author": "CichyZabójcaMURDERER, SKXL"
-      },
-      {
-        "title": "Manifest",
-        "src": "Muzyka/Manifest.mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "Sonda Uliczna",
-        "src": "Muzyka/Sonda_Uliczna.mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "ufo mnie uwiodło",
-        "src": "Muzyka/ufo_mnie_uwiodo(4).mp3",
-        "author": "CichyZabójcaMURDERER, Tutel, JanuszWick"
-      },
-      {
-        "title": "738",
-        "src": "Muzyka/738_ULEPSZONE(2).mp3",
-        "author": "CichyZabójcaMURDERER, JanuszWick"
-      },
-      {
-        "title": "To jest rym pecie",
-        "src": "Muzyka/to_jest_rym_pecie(2).mp3",
-        "author": "CichyZabójcaMURDERER, JanuszWick"
-      },
-      {
-        "title": "Piosenka o dzbanie",
-        "src": "Muzyka/PIOSENKA_O_DZBANIE(1).mp3",
-        "author": "CichyZabójcaMURDERER, Tutel"
-      },
-      {
-        "title": "PYK PYK",
-        "src": "Muzyka/PYK PYK.mp3",
-        "author": "CichyZabójcaMURDERER, JanuszWick"
-      },
-      {
-        "title": "apogeum",
-        "src": "Muzyka/apogeum(1).mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "gumoleum",
-        "src": "Muzyka/gumoleum.mp3",
-        "author": "CichyZabójcaMURDERER, JanuszWick, Tutel"
-      },
-      {
-        "title": "MARUNA",
-        "src": "Muzyka/MARUNA(5).mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "strangled",
-        "src": "Muzyka/Jakub Marek - strangled 2025-11-02 16_15.mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "Mocne emocje",
-        "src": "Muzyka/mocne emocje.mp3",
-        "author": "CichyZabójcaMURDERER, JanuszWick"
-      },
-      {
-        "title": "Zły",
-        "src": "Muzyka/zy(1).mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "Propleksja",
-        "src": "Muzyka/Propleksja(3).mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "ja-pi-di",
-        "src": "Muzyka/japidi.mp3",
-        "author": "CichyZabójcaMURDERER, JanuszWick"
-      },
-      {
-        "title": "błędny Terror",
-        "src": "Muzyka/błędny Terror.mp3",
-        "author": "CichyZabójcaMURDERER, JanuszWick"
-      },
-      {
-        "title": "Rap nie żyje on umarł",
-        "src": "Muzyka/Rap_nie_yje_on_umar.mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "BONUS 1 - poranne sranie w prlu",
-        "src": "Muzyka/poranne_sranie_w_prlu(1).mp3",
-        "author": "CichyZabójcaMURDERER"
-      }
-    ]
-  },
-  {
-    "title": "BAKTERIA MUSIC",
-    "slug": "Bakteria-music",
-    "year": "2026",
-    "cover": "okladka1.png",
-    "tracks": [
-      {
-        "title": "1. Baktiera music",
-        "src": "Muzyka/Baktiera music.mp3",
-        "author": "Tutel, Dwupak, JanuszWick, CichyZabójcaMURDERER"
-      },
-      {
-        "title": "2. trepa martretor",
-        "src": "Muzyka/trepa martretor.mp3",
-        "author": "Dwupak"
-      },
-      {
-        "title": "3. lolololo",
-        "src": "Muzyka/lolololo.mp3",
-        "author": "Dwupak"
-      },
-      {
-        "title": "4. grzyptop",
-        "src": "Muzyka/grzyptop.mp3",
-        "author": "Dwupak"
-      },
-      {
-        "title": "5. Musardrop",
-        "src": "Muzyka/Musardrop.mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "6. pindoloroperomero",
-        "src": "Muzyka/pindoloroperomero.mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "7. popsmoke",
-        "src": "Muzyka/popsmoke.mp3",
-        "author": "Dwupak"
-      },
-      {
-        "title": "8. szczerbortyczak",
-        "src": "Muzyka/szczerbortyczak.mp3",
-        "author": "Dwupak"
-      },
-      {
-        "title": "9. gnietwa portuwina",
-        "src": "Muzyka/gnietwa portuwina.mp3",
-        "author": "Dwupak, Tutel, CichyZabójcaMURDERER"
-      },
-      {
-        "title": "10. peptyd poltergeist",
-        "src": "Muzyka/peptyd poltergeist.mp3",
-        "author": "Dwupak, Tutel"
-      },
-      {
-        "title": "11. mr beast",
-        "src": "Muzyka/mr beast.mp3",
-        "author": "Tutel"
-      },
-      {
-        "title": "12. flegma pierdolony szlam",
-        "src": "Muzyka/flegma pierdolony szlam.mp3",
-        "author": "Dwupak"
-      },
-      {
-        "title": "13. ostatnia nocka w czopie",
-        "src": "Muzyka/ostatnia nocka w czopie.mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "14. lekcja fl-a dla roberta",
-        "src": "Muzyka/lekcja fla dla roberta.mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "15. Mediwal Bakteria",
-        "src": "Muzyka/medival bakteria.wav",
-        "author": "JanuszWick"
-      },
-      {
-        "title": "16. CWEL BIT",
-        "src": "Muzyka/Cwel bit.mp3",
-        "author": "JanuszWick"
-      },
-      {
-        "title": "17. EAR RAPING",
-        "src": "Muzyka/EAR RAPING.mp3",
-        "author": "CichyZabójcaMURDERER"
-      }
-    ],
-    "bgImage": "baktierrrra.png"
-  },
-  {
-    "title": "EUROPOP",
-    "slug": "Europop",
-    "year": "2026",
-    "cover": "EUROPOP.jpg",
-    "tracks": [
-      {
-        "title": "1. Crazy La Kaka",
-        "src": "Muzyka/crazy la kaka.mp3",
-        "author": "Tutel, CichyZabójcaMURDERER"
-      },
-      {
-        "title": "2. Man Made Marmolade",
-        "src": "Muzyka/manmade marmolade1 (1).mp3",
-        "author": "Tutel, CichyZabójcaMURDERER"
-      },
-      {
-        "title": "3. Freaky Aiden",
-        "src": "Muzyka/fraky eden.mp3",
-        "author": "Tutel, CichyZabójcaMURDERER, Dwupak"
-      },
-      {
-        "title": "4. Penis Music",
-        "src": "Muzyka/Penis Music.m4a",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "5. Eat My Shit",
-        "src": "Muzyka/eat my shitt4.mp3",
-        "author": "Tutel, CichyZabójcaMURDERER"
-      },
-      {
-        "title": "6. SONDO",
-        "src": "Muzyka/SONDO(2).mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "7. Niech Żyje Robota",
-        "src": "Muzyka/niech żyje robota.mp3",
-        "author": "Tutel, CichyZabójcaMURDERER, Dwupak, JanuszWick"
-      },
-      {
-        "title": "8. I Dont Want To Study",
-        "src": "Muzyka/i dont want to study.mp3",
-        "author": "Tutel, CichyZabójcaMURDERER"
-      },
-      {
-        "title": "9. Belly Dancer",
-        "src": "Muzyka/belly_dancer(1).mp3",
-        "author": "Tutel, CichyZabójcaMURDERER"
-      },
-      {
-        "title": "10. The Ballad Of Johnny With A Metal Balls",
-        "src": "Muzyka/Ballad Of Johnny With A Metal Balls.mp3",
-        "author": "Tutel, CichyZabójcaMURDERER"
-      },
-      {
-        "title": "11. Surrender",
-        "src": "Muzyka/surender 2.mp3",
-        "author": "Tutel, CichyZabójcaMURDERER, Dwupak"
-      },
-      {
-        "title": "12. Mr bamboo",
-        "src": "Muzyka/mr bamboo1.mp3",
-        "author": "Tutel, CichyZabójcaMURDERER, Dwupak"
-      },
-      {
-        "title": "13. Truth Been Told",
-        "src": "Muzyka/truth been told.mp3",
-        "author": "Tutel, CichyZabójcaMURDERER"
-      },
-      {
-        "title": "14. Piotr Paweł",
-        "src": "Muzyka/piotr paweł (1).mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "15. Dont Get Caught",
-        "src": "Muzyka/don't get caught.mp3",
-        "author": "SKXL"
-      },
-      {
-        "title": "16. Maczuga",
-        "src": "Muzyka/maczuga czuga.mp3",
-        "author": "Tutel, CichyZabójcaMURDERER, Dwupak"
-      },
-      {
-        "title": "17. (Bonus) Surrender (Slowed+Reverb)",
-        "src": "Muzyka/suredner slowed reverb (1).mp3",
-        "author": "Tutel"
-      }
-    ]
-  },
-  {
-    "title": "Alien Invasion 51",
-    "slug": "alien-invasion",
-    "year": "2026",
-    "cover": "alien_invasion.png",
-    "tracks": [
-      {
-        "title": "1. Human extermination",
-        "src": "Muzyka/human extermination.mp3",
-        "author": "Tutel"
-      },
-      {
-        "title": "2. Alien hip hop",
-        "src": "Muzyka/alien hip hop.mp3",
-        "author": "Dwupak"
-      },
-      {
-        "title": "3. Im a fucking alien",
-        "src": "Muzyka/Im a fucking alien.mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "4. Me and my ufo",
-        "src": "Muzyka/me and my ufo.mp3",
-        "author": "Tutel"
-      },
-      {
-        "title": "5. Kepler",
-        "src": "Muzyka/Kepler.mp3",
-        "author": "CichyZabójcaMURDERER"
-      },
-      {
-        "title": "6. Alien Slime",
-        "src": "Muzyka/kosmiczny szlam.mp3",
-        "author": "Tutel, CichyZabójcaMURDERER"
-      },
-      {
-        "title": "7. Human music",
-        "src": "Muzyka/human music.mp3",
-        "author": "Dwupak, CichyZabójcaMURDERER, Tutel"
-      }
-    ]
-  }
-]
+{
+  "albums": [
+    {
+      "title": "HIPHOP X",
+      "slug": "Hiphop-x",
+      "year": "2026",
+      "cover": "HIPHOPX.png",
+      "tracks": [
+        {
+          "title": "Modlitwa Polaka",
+          "src": "Muzyka/MODLITWA.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "Rynsztok",
+          "src": "Muzyka/Rynsztok.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "Cały w dżinie",
+          "src": "Muzyka/cau_w_dzinie.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "Akapela Makrela",
+          "src": "Muzyka/AKAPELA_MAKRELA(7).mp3",
+          "author": "CichyZabójcaMURDERER, JanuszWick"
+        },
+        {
+          "title": "Freeway Cola",
+          "src": "Muzyka/FREEWAY_COLA_BEZ_DODATKOW(1).mp3",
+          "author": "CichyZabójcaMURDERER, JanuszWick"
+        },
+        {
+          "title": "Maria Konopnicka",
+          "src": "Muzyka/Maria_Konopnicka(5).mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "The price is wrong",
+          "src": "Muzyka/The_Price_is_Wrong (1).mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "ILUMINACJE",
+          "src": "Muzyka/ILUMINACJE(2) (1).mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "Gerbert",
+          "src": "Muzyka/Gerbert.mp3",
+          "author": "CichyZabójcaMURDERER, JanuszWick"
+        },
+        {
+          "title": "Moje gbokie wyznanie",
+          "src": "Muzyka/Moje_gbokie_wyznanie(1).mp3",
+          "author": "CichyZabójcaMURDERER, SKXL"
+        },
+        {
+          "title": "Manifest",
+          "src": "Muzyka/Manifest (1).mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "Sonda Uliczna",
+          "src": "Muzyka/Sonda_Uliczna.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "ufo mnie uwiodło",
+          "src": "Muzyka/ufo_mnie_uwiodo(4).mp3",
+          "author": "CichyZabójcaMURDERER, Tutel, JanuszWick"
+        },
+        {
+          "title": "738",
+          "src": "Muzyka/738_ULEPSZONE(2).mp3",
+          "author": "CichyZabójcaMURDERER, JanuszWick"
+        },
+        {
+          "title": "To jest rym pecie",
+          "src": "Muzyka/to_jest_rym_pecie(2).mp3",
+          "author": "CichyZabójcaMURDERER, JanuszWick"
+        },
+        {
+          "title": "Piosenka o dzbanie",
+          "src": "Muzyka/PIOSENKA_O_DZBANIE(1).mp3",
+          "author": "CichyZabójcaMURDERER, Tutel"
+        },
+        {
+          "title": "PYK PYK",
+          "src": "Muzyka/PYK PYK.mp3",
+          "author": "CichyZabójcaMURDERER, JanuszWick"
+        },
+        {
+          "title": "apogeum",
+          "src": "Muzyka/apogeum(1).mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "gumoleum",
+          "src": "Muzyka/gumoleum.mp3",
+          "author": "CichyZabójcaMURDERER, JanuszWick, Tutel"
+        },
+        {
+          "title": "MARUNA",
+          "src": "Muzyka/MARUNA(5).mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "strangled",
+          "src": "Muzyka/Jakub Marek - strangled 2025-11-02 16_15.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "Mocne emocje",
+          "src": "Muzyka/mocne emocje.mp3",
+          "author": "CichyZabójcaMURDERER, JanuszWick"
+        },
+        {
+          "title": "Zły",
+          "src": "Muzyka/zy(1).mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "Propleksja",
+          "src": "Muzyka/Propleksja(3).mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "ja-pi-di",
+          "src": "Muzyka/japidi.mp3",
+          "author": "CichyZabójcaMURDERER, JanuszWick"
+        },
+        {
+          "title": "błędny Terror",
+          "src": "Muzyka/błędny Terror.mp3",
+          "author": "CichyZabójcaMURDERER, JanuszWick"
+        },
+        {
+          "title": "Rap nie żyje on umarł",
+          "src": "Muzyka/Rap_nie_yje_on_umar.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "BONUS 1 - poranne sranie w prlu",
+          "src": "Muzyka/poranne_sranie_w_prlu(1).mp3",
+          "author": "CichyZabójcaMURDERER"
+        }
+      ]
+    },
+    {
+      "title": "BAKTERIA MUSIC",
+      "slug": "Bakteria-music",
+      "year": "2026",
+      "cover": "okladka1.png",
+      "tracks": [
+        {
+          "title": "1. Baktiera music",
+          "src": "Muzyka/Baktiera music.mp3",
+          "author": "Tutel, Dwupak, JanuszWick, CichyZabójcaMURDERER"
+        },
+        {
+          "title": "2. trepa martretor",
+          "src": "Muzyka/trepa martretor.mp3",
+          "author": "Dwupak"
+        },
+        {
+          "title": "3. lolololo",
+          "src": "Muzyka/lolololo.mp3",
+          "author": "Dwupak"
+        },
+        {
+          "title": "4. grzyptop",
+          "src": "Muzyka/grzyptop.mp3",
+          "author": "Dwupak"
+        },
+        {
+          "title": "5. Musardrop",
+          "src": "Muzyka/Musardrop.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "6. pindoloroperomero",
+          "src": "Muzyka/pindoloroperomero.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "7. popsmoke",
+          "src": "Muzyka/popsmoke.mp3",
+          "author": "Dwupak"
+        },
+        {
+          "title": "8. szczerbortyczak",
+          "src": "Muzyka/szczerbortyczak.mp3",
+          "author": "Dwupak"
+        },
+        {
+          "title": "9. gnietwa portuwina",
+          "src": "Muzyka/gnietwa portuwina.mp3",
+          "author": "Dwupak, Tutel, CichyZabójcaMURDERER"
+        },
+        {
+          "title": "10. peptyd poltergeist",
+          "src": "Muzyka/peptyd poltergeist.mp3",
+          "author": "Dwupak, Tutel"
+        },
+        {
+          "title": "11. mr beast",
+          "src": "Muzyka/mr beast.mp3",
+          "author": "Tutel"
+        },
+        {
+          "title": "12. flegma pierdolony szlam",
+          "src": "Muzyka/flegma pierdolony szlam.mp3",
+          "author": "Dwupak"
+        },
+        {
+          "title": "13. ostatnia nocka w czopie",
+          "src": "Muzyka/ostatnia nocka w czopie.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "14. lekcja fl-a dla roberta",
+          "src": "Muzyka/lekcja fla dla roberta.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "15. Mediwal Bakteria",
+          "src": "Muzyka/medival bakteria.wav",
+          "author": "JanuszWick"
+        },
+        {
+          "title": "16. CWEL BIT",
+          "src": "Muzyka/Cwel bit.mp3",
+          "author": "JanuszWick"
+        },
+        {
+          "title": "17. EAR RAPING",
+          "src": "Muzyka/EAR RAPING.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "18. SchizoEnhancer",
+          "src": "Muzyka/SchizoEnhancer.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "19. Kadżon mahoniowy",
+          "src": "Muzyka/kadżon mahoniowy.mp3",
+          "author": "Tutel"
+        },
+        {
+          "title": "20. chujostwo",
+          "src": "Muzyka/CHUJOWSTWO.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "21. akademia bałagan",
+          "src": "Muzyka/akademia bałagan.mp3",
+          "author": "Dwupak, Tutel"
+        }
+      ],
+      "bgImage": "baktierrrra.png"
+    },
+    {
+      "title": "EUROPOP",
+      "slug": "Europop",
+      "year": "2026",
+      "cover": "EUROPOP.jpg",
+      "tracks": [
+        {
+          "title": "1. Crazy La Kaka",
+          "src": "Muzyka/crazy la kaka.mp3",
+          "author": "Tutel, CichyZabójcaMURDERER"
+        },
+        {
+          "title": "2. Man Made Marmolade",
+          "src": "Muzyka/manmade marmolade1 (1).mp3",
+          "author": "Tutel, CichyZabójcaMURDERER"
+        },
+        {
+          "title": "3. Freaky Aiden",
+          "src": "Muzyka/fraky eden.mp3",
+          "author": "Tutel, CichyZabójcaMURDERER, Dwupak"
+        },
+        {
+          "title": "4. Penis Music",
+          "src": "Muzyka/Penis Music.m4a",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "5. Eat My Shit",
+          "src": "Muzyka/eat my shitt4.mp3",
+          "author": "Tutel, CichyZabójcaMURDERER"
+        },
+        {
+          "title": "6. SONDO",
+          "src": "Muzyka/SONDO(2).mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "7. Niech Żyje Robota",
+          "src": "Muzyka/niech żyje robota.mp3",
+          "author": "Tutel, CichyZabójcaMURDERER, Dwupak, JanuszWick"
+        },
+        {
+          "title": "8. I Dont Want To Study",
+          "src": "Muzyka/i dont want to study.mp3",
+          "author": "Tutel, CichyZabójcaMURDERER"
+        },
+        {
+          "title": "9. Belly Dancer",
+          "src": "Muzyka/belly_dancer(1).mp3",
+          "author": "Tutel, CichyZabójcaMURDERER"
+        },
+        {
+          "title": "10. The Ballad Of Johnny With A Metal Balls",
+          "src": "Muzyka/Ballad Of Johnny With A Metal Balls.mp3",
+          "author": "Tutel, CichyZabójcaMURDERER"
+        },
+        {
+          "title": "11. Surrender",
+          "src": "Muzyka/surender 2.mp3",
+          "author": "Tutel, CichyZabójcaMURDERER, Dwupak"
+        },
+        {
+          "title": "12. Mr bamboo",
+          "src": "Muzyka/mr bamboo1.mp3",
+          "author": "Tutel, CichyZabójcaMURDERER, Dwupak"
+        },
+        {
+          "title": "13. Truth Been Told",
+          "src": "Muzyka/truth been told.mp3",
+          "author": "Tutel, CichyZabójcaMURDERER"
+        },
+        {
+          "title": "14. Piotr Paweł",
+          "src": "Muzyka/piotr paweł (1).mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "15. Dont Get Caught",
+          "src": "Muzyka/don't get caught.mp3",
+          "author": "SKXL"
+        },
+        {
+          "title": "16. Maczuga",
+          "src": "Muzyka/maczuga czuga.mp3",
+          "author": "Tutel, CichyZabójcaMURDERER, Dwupak"
+        },
+        {
+          "title": "17. (Bonus) Surrender (Slowed+Reverb)",
+          "src": "Muzyka/suredner slowed reverb (1).mp3",
+          "author": "Tutel"
+        }
+      ]
+    },
+    {
+      "title": "Alien Invasion 51",
+      "slug": "alien-invasion",
+      "year": "2026",
+      "cover": "alien_invasion.png",
+      "tracks": [
+        {
+          "title": "1. Human extermination",
+          "src": "Muzyka/human extermination.mp3",
+          "author": "Tutel"
+        },
+        {
+          "title": "2. Alien hip hop",
+          "src": "Muzyka/alien hip hop.mp3",
+          "author": "Dwupak"
+        },
+        {
+          "title": "3. Im a fucking alien",
+          "src": "Muzyka/Im a fucking alien.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "4. Me and my ufo",
+          "src": "Muzyka/me and my ufo.mp3",
+          "author": "Tutel"
+        },
+        {
+          "title": "5. Kepler",
+          "src": "Muzyka/Kepler.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "6. Alien Slime",
+          "src": "Muzyka/kosmiczny szlam.mp3",
+          "author": "Tutel, CichyZabójcaMURDERER"
+        },
+        {
+          "title": "7. Human music",
+          "src": "Muzyka/human music.mp3",
+          "author": "Dwupak, CichyZabójcaMURDERER, Tutel"
+        }
+      ]
+    },
+    {
+      "title": "Primitive band",
+      "slug": "primitive-band",
+      "year": "2026",
+      "cover": "primitive.png",
+      "tracks": [
+        {
+          "title": "lost in amazonia",
+          "src": "Muzyka/lost in amazonia.mp3",
+          "author": "Tutel"
+        },
+        {
+          "title": "wonderful sounds of africa",
+          "src": "Muzyka/wonderful sounds of africa.mp3",
+          "author": "Dwupak"
+        },
+        {
+          "title": "welcome to the jungle",
+          "src": "Muzyka/welcome to the jungle.mp3",
+          "author": "CichyZabójcaMURDERER"
+        }
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "nazwaKafelka": "JanuszWick",
+      "zdjecie": "janusz.png",
+      "opis": "serwus, to ja JanuszWick. wszyscy mnie znają ale mnie nie doceniają. Mam chore popędy i tworze muzykę od kturej ci staje. w jajach mam mikroplastik a obok mikropenis.",
+      "imie": "Eliasz Zygielbojm",
+      "wzrost": "178cm",
+      "waga": "82kg",
+      "bmi": "25.88",
+      "pesel": "20116706106",
+      "dlugoscWlosow": "24",
+      "kolorOczu": "niebieski",
+      "iloscPalcy": "10",
+      "adresZamieszkania": "Weteranów 69 Radzymin 05-250 Polska",
+      "numerTelefonu": "0(700) 880 717"
+    },
+    {
+      "nazwaKafelka": "Dwupak",
+      "zdjecie": "dwupak.png",
+      "opis": "nie jestem proktologiem ale moge zajrzec. mam malego ale smierdzi jak duzy.",
+      "imie": "cezary szwindel",
+      "wzrost": "0,0000000000000012 mil morskich",
+      "waga": "324 000 karatow",
+      "bmi": "20",
+      "pesel": "77100826942",
+      "dlugoscWlosow": "1",
+      "kolorOczu": "rzułty",
+      "iloscPalcy": "10",
+      "adresZamieszkania": "16 Soutine St., Tel Awiw 6468408",
+      "numerTelefonu": "112"
+    },
+    {
+      "nazwaKafelka": "CichyZabójcaMURDERER",
+      "zdjecie": "cichy.png",
+      "opis": "cześc jestem cichym zabójcą, kleje bity i pisze tekst. nazywają mnie ( take mike, rampage bazooka lub cwel). Jezeli chcesz zebym ci skleił chujowy bit to dzwoń: 116111",
+      "imie": "Czypa Penda",
+      "wzrost": "186cm",
+      "waga": "73kg",
+      "bmi": "21,1",
+      "pesel": "23509871235",
+      "dlugoscWlosow": "łysy",
+      "kolorOczu": "Piwny lecz w zime zielony",
+      "iloscPalcy": "21",
+      "adresZamieszkania": "Feta w piździe, Kreta, Grecja",
+      "numerTelefonu": "116111"
+    },
+    {
+      "nazwaKafelka": "Tutel",
+      "zdjecie": "tutel.png",
+      "opis": "czesc, jestem tutel jestem maly i robie muze",
+      "imie": "Tutel",
+      "wzrost": "163 cm",
+      "waga": "98 kg",
+      "bmi": "niedowaga",
+      "pesel": "74021753894",
+      "dlugoscWlosow": "na jeża",
+      "kolorOczu": "nie wiem bo jestem ślepy",
+      "iloscPalcy": "19",
+      "adresZamieszkania": "82-522 Kaniczki",
+      "numerTelefonu": "48+ 254549330"
+    }
+  ]
+}
