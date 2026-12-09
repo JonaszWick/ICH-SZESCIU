@@ -381,6 +381,8 @@
     .seek-bar {
       flex: 1; height: 18px; display: flex;
       align-items: center; position: relative; cursor: pointer;
+      touch-action: none;
+    }
     }
     .seek-track {
       width: 100%; height: 4px; background: #333;
@@ -413,6 +415,7 @@
     .volume-bar {
       width: 80px; height: 16px; display: flex;
       align-items: center; position: relative; cursor: pointer;
+      touch-action: none;
     }
     .volume-track {
       width: 100%; height: 4px; background: #333;
@@ -543,11 +546,11 @@
     }
     .gen-toast.show { opacity: 1; }
 
-      @media (min-width: 701px) {
-            body {
-              zoom: 1.33;
-            }
-          }
+    @media (min-width: 701px) {
+      body {
+        zoom: 1.33;
+      }
+    }
 
     @media (max-width: 700px) {
       body {
@@ -1682,16 +1685,40 @@
       }
     });
 
+    function getClientX(e) {
+      if (e.touches && e.touches.length > 0) return e.touches[0].clientX;
+      if (e.changedTouches && e.changedTouches.length > 0) return e.changedTouches[0].clientX;
+      return e.clientX;
+    }
+
     let isSeeking = false;
     function seekTo(e) {
       if (!audio.duration) return;
       const rect = plSeek.getBoundingClientRect();
-      const x = Math.max(0, Math.min(e.clientX - rect.left, rect.width));
+      if (!rect.width) return;
+      const clientX = getClientX(e);
+      const x = Math.max(0, Math.min(clientX - rect.left, rect.width));
       audio.currentTime = (x / rect.width) * audio.duration;
     }
+
     plSeek.addEventListener('mousedown', (e) => { isSeeking = true; seekTo(e); });
+    plSeek.addEventListener('touchstart', (e) => {
+      e.preventDefault();
+      isSeeking = true;
+      seekTo(e);
+    }, { passive: false });
+
     document.addEventListener('mousemove', (e) => { if (isSeeking) seekTo(e); });
+    document.addEventListener('touchmove', (e) => {
+      if (isSeeking) {
+        e.preventDefault();
+        seekTo(e);
+      }
+    }, { passive: false });
+
     document.addEventListener('mouseup', () => { isSeeking = false; });
+    document.addEventListener('touchend', () => { isSeeking = false; });
+    document.addEventListener('touchcancel', () => { isSeeking = false; });
 
     let volume = parseFloat(localStorage.getItem('playerVolume'));
     if (isNaN(volume)) volume = 1;
@@ -1703,17 +1730,42 @@
       plVolHandle.style.left = (volume * 100) + '%';
       localStorage.setItem('playerVolume', volume);
     }
+
     let isVolDragging = false;
     function setVolumeFromEvent(e) {
       const rect = plVolume.getBoundingClientRect();
-      const x = Math.max(0, Math.min(e.clientX - rect.left, rect.width));
+      if (!rect.width) return;
+      const clientX = getClientX(e);
+      const x = Math.max(0, Math.min(clientX - rect.left, rect.width));
       volume = x / rect.width;
       if (volume > 0) lastVolume = volume;
       applyVolume();
     }
-    plVolume.addEventListener('mousedown', (e) => { isVolDragging = true; setVolumeFromEvent(e); });
-    document.addEventListener('mousemove', (e) => { if (isVolDragging) setVolumeFromEvent(e); });
+
+    plVolume.addEventListener('mousedown', (e) => {
+      isVolDragging = true;
+      setVolumeFromEvent(e);
+    });
+    plVolume.addEventListener('touchstart', (e) => {
+      e.preventDefault();
+      isVolDragging = true;
+      setVolumeFromEvent(e);
+    }, { passive: false });
+
+    document.addEventListener('mousemove', (e) => {
+      if (isVolDragging) setVolumeFromEvent(e);
+    });
+    document.addEventListener('touchmove', (e) => {
+      if (isVolDragging) {
+        e.preventDefault();
+        setVolumeFromEvent(e);
+      }
+    }, { passive: false });
+
     document.addEventListener('mouseup', () => { isVolDragging = false; });
+    document.addEventListener('touchend', () => { isVolDragging = false; });
+    document.addEventListener('touchcancel', () => { isVolDragging = false; });
+
     plMute.addEventListener('click', () => { volume = volume > 0 ? 0 : (lastVolume || 1); applyVolume(); });
     applyVolume();
 
@@ -2072,6 +2124,5 @@
 
     window.addEventListener('DOMContentLoaded', () => { loadData(); });
   </script>
-
 </body>
 </html>
