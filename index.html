@@ -1919,6 +1919,32 @@
       });
     }
 
+    function addNewProfile() {
+      if (!profilesData) profilesData = [];
+      profilesData.push({
+        nazwaKafelka: "Nowy profil",
+        zdjecie: "",
+        opis: "",
+        imie: "",
+        wzrost: "",
+        waga: "",
+        bmi: "",
+        pesel: "",
+        dlugoscWlosow: "",
+        kolorOczu: "",
+        iloscPalcy: "",
+        adresZamieszkania: "",
+        numerTelefonu: ""
+      });
+      refreshProfilesEditor();
+    }
+
+    function removeProfile(idx) {
+      if (!profilesData || profilesData.length <= 1) return;
+      profilesData.splice(idx, 1);
+      refreshProfilesEditor();
+    }
+
     function refreshProfilesEditor() {
       const container = document.getElementById('gen-profiles-editor');
       if (!container) return;
@@ -1927,6 +1953,57 @@
         profilesData = JSON.parse(JSON.stringify(defaultProfiles));
       }
 
+      let html = `<button type="button" class="gen-btn-sm" style="margin-bottom:12px;" onclick="addNewProfile()">+ Dodaj profil</button>`;
+      profilesData.forEach((p, idx) => {
+        html += `
+          <div style="border:1px solid #333; padding:15px; margin-bottom:15px; background:#050505;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+              <h4 style="color:#1db954; font-size:14px; margin:0;">Profil #${idx + 1}: ${escapeHtml(p.nazwaKafelka || 'Bez nazwy')}</h4>
+              ${profilesData.length > 1 ? `<button type="button" class="gen-btn-sm gen-btn-danger" onclick="removeProfile(${idx})">Usuń</button>` : ''}
+            </div>
+            <label>Nazwa profilu</label>
+            <input type="text" value="${escapeHtml(p.nazwaKafelka)}" oninput="profilesData[${idx}].nazwaKafelka = this.value">
+
+            <label>Zdjęcie profilowe (ścieżka pliku)</label>
+            <input type="text" value="${escapeHtml(p.zdjecie)}" oninput="profilesData[${idx}].zdjecie = this.value">
+
+            <label>Opis (tekst nad tabelką)</label>
+            <textarea oninput="profilesData[${idx}].opis = this.value">${escapeHtml(p.opis || '')}</textarea>
+
+            <label>1. Imię</label>
+            <input type="text" value="${escapeHtml(p.imie)}" oninput="profilesData[${idx}].imie = this.value">
+
+            <label>2. Wzrost</label>
+            <input type="text" value="${escapeHtml(p.wzrost)}" oninput="profilesData[${idx}].wzrost = this.value">
+
+            <label>3. Waga</label>
+            <input type="text" value="${escapeHtml(p.waga)}" oninput="profilesData[${idx}].waga = this.value">
+
+            <label>4. BMI</label>
+            <input type="text" value="${escapeHtml(p.bmi)}" oninput="profilesData[${idx}].bmi = this.value">
+
+            <label>5. Pesel</label>
+            <input type="text" value="${escapeHtml(p.pesel)}" oninput="profilesData[${idx}].pesel = this.value">
+
+            <label>6. Długość włosów (cm)</label>
+            <input type="text" value="${escapeHtml(p.dlugoscWlosow)}" oninput="profilesData[${idx}].dlugoscWlosow = this.value">
+
+            <label>7. Kolor oczu</label>
+            <input type="text" value="${escapeHtml(p.kolorOczu)}" oninput="profilesData[${idx}].kolorOczu = this.value">
+
+            <label>8. Ilość palcy</label>
+            <input type="text" value="${escapeHtml(p.iloscPalcy)}" oninput="profilesData[${idx}].iloscPalcy = this.value">
+
+            <label>9. Adres zamieszkania</label>
+            <input type="text" value="${escapeHtml(p.adresZamieszkania)}" oninput="profilesData[${idx}].adresZamieszkania = this.value">
+
+            <label>10. Numer telefonu</label>
+            <input type="text" value="${escapeHtml(p.numerTelefonu)}" oninput="profilesData[${idx}].numerTelefonu = this.value">
+          </div>
+        `;
+      });
+      container.innerHTML = html;
+    }
       let html = '';
       profilesData.forEach((p, idx) => {
         html += `
