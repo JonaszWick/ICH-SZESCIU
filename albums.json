@@ -513,6 +513,30 @@
           "author": "CichyZabójcaMURDERER, JanuszWick"
         }
       ]
+    },
+    {
+      "title": "EREKTA",
+      "slug": "?album=EREKTA",
+      "year": "2025",
+      "cover": "EREKTA(2).jpg",
+      "bgImage": "dupa.jpg",
+      "tracks": [
+        {
+          "title": "Goon",
+          "src": "Muzyka/Jakub-Marek-Goon.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "Approaching",
+          "src": "Muzyka/Jakub-Marek-Approaching.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "Filament",
+          "src": "Muzyka/Jakub-Marek-Filament.mp3",
+          "author": "CichyZabójcaMURDERER"
+        }
+      ]
     }
   ],
   "profiles": [
