@@ -420,6 +420,50 @@
           "author": "CichyZabójcaMURDERER"
         }
       ]
+    },
+    {
+      "title": "I AM A GOBLIN",
+      "slug": "?album=I-AM-A-GOBLIN",
+      "year": "2025",
+      "cover": "Blue Wood.png",
+      "bgImage": "Mlg_illumianti.png",
+      "tracks": [
+        {
+          "title": "I AM A GOBLIN",
+          "src": "Muzyka/Jakub-Marek-I-AM-A-GOBLIN.mp3",
+          "author": "CichyZabójcaMURDERER, JanuszWick"
+        },
+        {
+          "title": "Trip",
+          "src": "Muzyka/Jakub-Marek-Psychodelka.mp3",
+          "author": "CichyZabójcaMURDERER, JanuszWick"
+        },
+        {
+          "title": "Exhuma",
+          "src": "Muzyka/Jakub-Marek-Lobotomia-goblina.mp3",
+          "author": "CichyZabójcaMURDERER, JanuszWick"
+        },
+        {
+          "title": "Horror",
+          "src": "Muzyka/Jakub-Marek-Goblin-po-psychotropach.mp3",
+          "author": "CichyZabójcaMURDERER, JanuszWick"
+        },
+        {
+          "title": "Sour Cream",
+          "src": "Muzyka/Jakub-Marek-Śmietana.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "The Downfall",
+          "src": "Muzyka/Jakub-Marek-Nie-tolerancja-laktozy.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "Grindr █▬█ █ ▀█▀",
+          "src": "Muzyka/Jakub-Marek-Mongolska-ranka-█▬█-█-▀█▀.mp3",
+          "author": "CichyZabójcaMURDERER, JanuszWick"
+        }
+      ]
     }
   ],
   "profiles": [
