@@ -726,7 +726,7 @@
 
   <div class="gen-toast" id="gen-toast">✅ Skopiowano!</div>
 
-  <script>
+<script>
     let albumsData = [];
     let profilesData = [];
     let genFiles = [];
@@ -860,8 +860,13 @@
     let trackStats = {};
 
     async function fetchAlbumStats(tracks) {
-      trackStats = {};
       const ids = tracks.map(t => getTrackId(t.src));
+      ids.forEach(id => {
+        if (!trackStats[id]) {
+          trackStats[id] = { dislikes: 0, views: 0 };
+        }
+      });
+
       const { data, error } = await _supabase
         .from('utwory')
         .select('id, dislikes, views')
@@ -876,23 +881,32 @@
 
     async function checkAndRegisterView(currentTime, duration, trackSrc) {
       if (!duration || duration <= 0 || viewRecordedForCurrentTrack) return;
-      
+
       const percent = (currentTime / duration) * 100;
       if (percent >= 15) {
         viewRecordedForCurrentTrack = true;
         const trackId = getTrackId(trackSrc);
-        
-        let currentViews = (trackStats[trackId] && trackStats[trackId].views) || 0;
-        let currentDislikes = (trackStats[trackId] && trackStats[trackId].dislikes) || 0;
-        const newViews = currentViews + 1;
-        
-        if (!trackStats[trackId]) trackStats[trackId] = {};
+
+        if (!trackStats[trackId]) {
+          const { data } = await _supabase
+            .from('utwory')
+            .select('dislikes, views')
+            .eq('id', trackId)
+            .maybeSingle();
+          trackStats[trackId] = {
+            views: (data && data.views) || 0,
+            dislikes: (data && data.dislikes) || 0
+          };
+        }
+
+        const newViews = (trackStats[trackId].views || 0) + 1;
+        const currentDislikes = trackStats[trackId].dislikes || 0;
         trackStats[trackId].views = newViews;
 
         await _supabase
           .from('utwory')
           .upsert({ id: trackId, views: newViews, dislikes: currentDislikes }, { onConflict: ['id'] });
-        
+
         updateTrackUIStats(trackId);
       }
     }
@@ -902,8 +916,20 @@
       const storageKey = `disliked_${trackId}`;
       const isAlreadyDisliked = localStorage.getItem(storageKey) === 'true';
 
-      let currentDislikes = (trackStats[trackId] && trackStats[trackId].dislikes) || 0;
-      let currentViews = (trackStats[trackId] && trackStats[trackId].views) || 0;
+      if (!trackStats[trackId]) {
+        const { data } = await _supabase
+          .from('utwory')
+          .select('dislikes, views')
+          .eq('id', trackId)
+          .maybeSingle();
+        trackStats[trackId] = {
+          views: (data && data.views) || 0,
+          dislikes: (data && data.dislikes) || 0
+        };
+      }
+
+      const currentDislikes = trackStats[trackId].dislikes || 0;
+      const currentViews = trackStats[trackId].views || 0;
 
       let newDislikes;
       const img = btnElement.querySelector('img');
@@ -920,7 +946,6 @@
         if (img) img.src = 'dislikeon.png';
       }
 
-      if (!trackStats[trackId]) trackStats[trackId] = {};
       trackStats[trackId].dislikes = newDislikes;
 
       const { error } = await _supabase
@@ -937,10 +962,10 @@
       if (statsGroup && trackStats[trackId]) {
         const d = trackStats[trackId].dislikes || 0;
         const v = trackStats[trackId].views || 0;
-        
+
         const countSpan = statsGroup.querySelector('.dislike-count');
         const viewsSpan = statsGroup.querySelector('.views-count');
-        
+
         if (countSpan) countSpan.textContent = d;
         if (viewsSpan) viewsSpan.textContent = v;
       }
@@ -1003,7 +1028,7 @@
       if (layer) layer.innerHTML = '';
     }
 
-function startFloating(imageSrc) {
+    function startFloating(imageSrc) {
       stopFloating();
       if (!imageSrc) return;
       const layer = document.getElementById('floating-layer');
@@ -1028,13 +1053,11 @@ function startFloating(imageSrc) {
         const h = H();
         const speed = SPEED_MIN + Math.random() * (SPEED_MAX - SPEED_MIN);
 
-        // Losowy cel na ekranie, w stronę którego obrazek wleci
         const targetX = Math.random() * Math.max(1, w - SIZE);
         const targetY = Math.random() * Math.max(1, h - SIZE);
 
-        // Losowa krawędź startowa spoza ekranu (0: góra, 1: prawo, 2: dół, 3: lewo)
         const edge = Math.floor(Math.random() * 4);
-        const offset = SIZE + 40 + Math.random() * 250; // rozrzut w czasie wlotu
+        const offset = SIZE + 40 + Math.random() * 250;
         let x, y;
 
         if (edge === 0) {
@@ -1070,13 +1093,11 @@ function startFloating(imageSrc) {
           it.x += it.vx * dt;
           it.y += it.vy * dt;
 
-          // Sprawdzamy, czy obrazek w całości wleciał już na ekran
           if (!it.entered) {
             if (it.x >= 0 && it.x + it.size <= w && it.y >= 0 && it.y + it.size <= h) {
               it.entered = true;
             }
           } else {
-            // Gdy już jest w środku — odbija się od krawędzi ekranu
             if (it.x <= 0) { it.x = 0; it.vx = Math.abs(it.vx); }
             else if (it.x + it.size >= w) { it.x = w - it.size; it.vx = -Math.abs(it.vx); }
             if (it.y <= 0) { it.y = 0; it.vy = Math.abs(it.vy); }
@@ -1286,7 +1307,7 @@ function startFloating(imageSrc) {
     function renderProfilesView() {
       const container = document.getElementById('profiles-container');
       if (!container) return;
-      
+
       let html = '';
       profilesData.forEach(p => {
         html += `
@@ -1423,16 +1444,14 @@ function startFloating(imageSrc) {
     const plVolHandle = document.getElementById('pl-volume-handle');
     const plBassBtn = document.getElementById('pl-bass-btn');
 
-    // Inicjalizacja Web Audio API
     function initAudioContext() {
       if (audioCtx) return;
       try {
         const AudioContext = window.AudioContext || window.webkitAudioContext;
         audioCtx = new AudioContext();
-        
+
         audioSourceNode = audioCtx.createMediaElementSource(audio);
-        
-        // Filtry i Distortion
+
         bassFilter = audioCtx.createBiquadFilter();
         bassFilter.type = 'lowshelf';
         bassFilter.frequency.setValueAtTime(250, audioCtx.currentTime);
@@ -1449,7 +1468,6 @@ function startFloating(imageSrc) {
         gainNode = audioCtx.createGain();
         gainNode.gain.setValueAtTime(1, audioCtx.currentTime);
 
-        // Łączenie węzłów: Audio -> BassFilter -> MidFilter -> Distortion -> Gain -> Destination
         audioSourceNode.connect(bassFilter);
         bassFilter.connect(midFilter);
         midFilter.connect(distortionNode);
@@ -1482,10 +1500,10 @@ function startFloating(imageSrc) {
 
       if (isBassBoostActive) {
         plBassBtn.classList.add('active');
-        if (bassFilter) bassFilter.gain.setTargetAtTime(35, audioCtx.currentTime, 0.05); // Masakra basowa
+        if (bassFilter) bassFilter.gain.setTargetAtTime(35, audioCtx.currentTime, 0.05);
         if (midFilter) midFilter.gain.setTargetAtTime(20, audioCtx.currentTime, 0.05);
-        if (distortionNode) distortionNode.curve = makeDistortionCurve(800); // Ostry ear rape clip
-        if (gainNode) gainNode.gain.setTargetAtTime(3.0, audioCtx.currentTime, 0.05); // Głośność x3
+        if (distortionNode) distortionNode.curve = makeDistortionCurve(800);
+        if (gainNode) gainNode.gain.setTargetAtTime(3.0, audioCtx.currentTime, 0.05);
       } else {
         plBassBtn.classList.remove('active');
         if (bassFilter) bassFilter.gain.setTargetAtTime(0, audioCtx.currentTime, 0.05);
@@ -1586,9 +1604,9 @@ function startFloating(imageSrc) {
     audio.addEventListener('ended', () => {
       playNextTrackAuto();
     });
-    
+
     audio.addEventListener('loadedmetadata', () => { plDuration.textContent = formatTime(audio.duration); });
-    
+
     audio.addEventListener('timeupdate', () => {
       if (!audio.duration) return;
       const pct = (audio.currentTime / audio.duration) * 100;
@@ -1801,7 +1819,7 @@ function startFloating(imageSrc) {
             <h4 style="color:#1db954; font-size:14px; margin-bottom:10px;">Profil #${idx + 1}: ${escapeHtml(p.nazwaKafelka || 'Bez nazwy')}</h4>
             <label>Nazwa profilu</label>
             <input type="text" value="${escapeHtml(p.nazwaKafelka)}" oninput="profilesData[${idx}].nazwaKafelka = this.value">
-            
+
             <label>Zdjęcie profilowe (ścieżka pliku)</label>
             <input type="text" value="${escapeHtml(p.zdjecie)}" oninput="profilesData[${idx}].zdjecie = this.value">
 
@@ -1910,7 +1928,7 @@ function startFloating(imageSrc) {
         const bgImage = document.getElementById('gen-bgimage').value.trim();
         const newAlbum = { title, slug, year, cover };
         if (bgImage) newAlbum.bgImage = bgImage;
-        
+
         newAlbum.tracks = genFiles.map(f => {
           const authorFormatted = normalizeAuthorsString(f.author);
           return {
