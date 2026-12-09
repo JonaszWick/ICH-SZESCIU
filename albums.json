@@ -464,6 +464,55 @@
           "author": "CichyZabójcaMURDERER, JanuszWick"
         }
       ]
+    },
+    {
+      "title": "BAGNO INCELA",
+      "slug": "https://ich-szesciu.vercel.app/?album=Bagno-Incela",
+      "year": "2026",
+      "cover": "MARY FORD.png",
+      "bgImage": "wild_goblin_with_control_rig_i_epic_skeleton_3d_model_c4d_max_obj_fbx_ma_lwo_3ds_3dm_stl_4755094_m.png",
+      "tracks": [
+        {
+          "title": "Circus",
+          "src": "Muzyka/GOBLIN CIRCUSmp3.mp3",
+          "author": "CichyZabójcaMURDERER, JanuszWick"
+        },
+        {
+          "title": "Draugr",
+          "src": "Muzyka/DRAUGR.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "Drill",
+          "src": "Muzyka/GOBLIN DRILL.mp3",
+          "author": "CichyZabójcaMURDERER, JanuszWick"
+        },
+        {
+          "title": "Techno",
+          "src": "Muzyka/GOBLIN TECHNO.mp3",
+          "author": "CichyZabójcaMURDERER, JanuszWick"
+        },
+        {
+          "title": "Playthrough",
+          "src": "Muzyka/GOBLIN GRA.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "Sex On The Bagno",
+          "src": "Muzyka/SEX ON THE BAGNO.mp3",
+          "author": "CichyZabójcaMURDERER, JanuszWick"
+        },
+        {
+          "title": "Pretty Goblin",
+          "src": "Muzyka/PIEKNA GOBLINKA.mp3",
+          "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "Romeo",
+          "src": "Muzyka/ROMEO.mp3",
+          "author": "CichyZabójcaMURDERER, JanuszWick"
+        }
+      ]
     }
   ],
   "profiles": [
