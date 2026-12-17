@@ -405,11 +405,6 @@
       "cover": "primitive.png",
       "tracks": [
         {
-          "title": "The kah of rah",
-          "src": "the kah of rah.mp3",
-          "author": "JanuszWick"
-        },
-        {
           "title": "lost in amazonia",
           "src": "Muzyka/lost in amazonia.mp3",
           "author": "Tutel"
@@ -423,6 +418,11 @@
           "title": "welcome to the jungle",
           "src": "Muzyka/welcome to the jungle.mp3",
           "author": "CichyZabójcaMURDERER"
+        },
+        {
+          "title": "The kah of rah",
+          "src": "Muzyka/the kah of rah.mp3",
+          "author": "JanuszWick"
         }
       ]
     },
